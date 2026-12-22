@@ -1,4 +1,5 @@
 // Hourly Solana paper-trading entry (solana-bars-1h template).
+// Dec 21 luna session version: robust configuration retained as-is.
 //
 // The scored window is 72 hourly bars, long only, $10,000 paper
 // capital, ranked by net PnL; a prize additionally requires beating
